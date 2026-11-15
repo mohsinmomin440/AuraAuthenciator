@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive launcher icon (Android 8+). The foreground layer is the user's own icon
+  artwork drawn large enough (384px of the 432px canvas) that the tile fully covers
+  every launcher mask (circle / squircle / rounded square), so the icon renders as a
+  seamless dark circle with the shield centered — no white backdrop ring.
+  The monochrome layer (alpha silhouette) powers Android 13+ themed icons.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/aura_launcher_bg" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+    <monochrome android:drawable="@mipmap/ic_launcher_monochrome" />
+</adaptive-icon>

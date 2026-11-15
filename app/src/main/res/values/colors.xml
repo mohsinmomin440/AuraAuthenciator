@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Near-black ink used for the window background so the very first frame is dark. -->
+    <color name="aura_bg">#FF05060B</color>
+    <color name="aura_launcher_bg">#FF05060B</color>
+    <color name="opra_bg">#FF05060B</color>
+    <color name="opra_launcher_bg">#FF05060B</color>
+</resources>
