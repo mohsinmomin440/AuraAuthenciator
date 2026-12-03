@@ -2,7 +2,7 @@ AURA AUTHENTICATOR LICENSE 1.0
 ==============================
 
 Copyright (c) 2026 Mohsinali Momin
-Original Base Copyright (c) 2026 Aryansh Rai (@aryanshrai03)
+
 
 Developer:        Mohsinali Momin
 GitHub:           @mohsinmomin440
